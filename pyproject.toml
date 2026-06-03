@@ -1,0 +1,14 @@
+[project]
+name = "data-visualization"
+version = "0.1.0"
+description = "Data visualization using Matplotlib, Seaborn, and Plotly — static and interactive charts"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "numpy",
+    "pandas",
+    "jupyterlab",
+]
